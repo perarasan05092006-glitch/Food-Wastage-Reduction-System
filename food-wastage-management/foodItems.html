@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Wastage Reduction System</title>
+    <link rel="stylesheet" href="css/fooditem.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <script>
+    function logout() {
+      window.location.href = "login.html";
+    }
+  </script>
+  <body>
+    <div class="container">
+      <header
+        style="
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        "
+      >
+        <h1>
+          <a href="foodItems.html" style="text-decoration: none">
+            <i class="fas fa-utensils"></i> Food Wastage Reduction
+          </a>
+        </h1>
+        <nav style="display: flex; gap: 1rem">
+          <button onclick="showDonateForm()" class="donate-btn">
+            <i class="fas fa-hand-holding-heart"></i> Donate Food
+          </button>
+          <button
+            onclick="logout()"
+            class="logout-btn"
+            style="
+              background-color: #ff4d4d;
+              color: white;
+              padding: 0.5rem 1rem;
+              border: none;
+              border-radius: 5px;
+            "
+          >
+            <i class="fas fa-sign-out-alt"></i> Logout
+          </button>
+        </nav>
+      </header>
+
+      <main>
+        <div class="donate-form" id="donateForm">
+          <h2><i class="fas fa-gift"></i> Donate Food</h2>
+          <form id="foodDonationForm">
+            <input
+              type="text"
+              id="foodName"
+              placeholder="Food Item Name"
+              required
+            />
+            <input
+              type="number"
+              id="quantity"
+              placeholder="Quantity (servings)"
+              required
+            />
+            <input
+              type="text"
+              id="location"
+              placeholder="Pickup Location"
+              required
+            />
+            <input type="datetime-local" id="expiryTime" required />
+            <input
+              type="text"
+              id="contactName"
+              placeholder="Contact Person Name"
+              required
+            />
+            <input
+              type="tel"
+              id="contactPhone"
+              placeholder="Contact Phone Number"
+              required
+            />
+            <input
+              type="email"
+              id="contactEmail"
+              placeholder="Contact Email"
+              required
+            />
+            <textarea
+              id="description"
+              placeholder="Description (food type, cooking time, etc.)"
+              required
+            ></textarea>
+            <button
+              type="submit"
+              style="width: 100%; padding: 1rem; font-size: 1.2rem"
+            >
+              <i class="fas fa-paper-plane"></i> Submit Donation
+            </button>
+            <a href="foodItems.html">Go Home</a>
+          </form>
+        </div>
+
+        <div class="available-food">
+          <h2><i class="fas fa-hamburger"></i> Available Food</h2>
+          <div class="food-listings" id="foodListings"></div>
+        </div>
+      </main>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

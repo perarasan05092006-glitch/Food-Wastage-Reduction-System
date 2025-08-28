@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(135deg, #d2d7d2, #2e8b57);
+        font-family: Arial, sans-serif;
+        margin: 0;
+      }
+      .container {
+        background: white;
+        padding: 2rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        max-width: 400px;
+        width: 100%;
+      }
+      h1 {
+        color: #4caf50;
+        margin-bottom: 1.5rem;
+      }
+      label {
+        font-weight: bold;
+        display: block;
+        margin: 0.5rem 0 0.2rem;
+      }
+      input {
+        width: 100%;
+        padding: 0.7rem;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        margin-bottom: 1rem;
+        font-size: 1rem;
+      }
+      button {
+        background: #4caf50;
+        color: white;
+        padding: 0.7rem;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: background 0.3s ease;
+        width: 100%;
+      }
+      button:hover {
+        background: #45a049;
+      }
+      .error {
+        color: red;
+        margin-top: 0.5rem;
+        font-size: 0.9rem;
+      }
+      .success {
+        color: green;
+        margin-top: 0.5rem;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Login</h1>
+      <form id="loginForm">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required />
+
+        <button type="submit">Login</button>
+        <p style="margin-top: 1rem">
+          Don't have an account?
+          <a
+            href="register.html"
+            style="color: #8b2e2e; text-decoration: none; font-weight: bold"
+            >Register</a
+          >
+        </p>
+      </form>
+      <script src="js/app.js"></script>
+    </div>
+  </body>
+</html>
